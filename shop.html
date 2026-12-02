@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shop All Products | Lumora</title>
+  <meta name="description" content="Browse, search, filter and sort all Lumora products." />
+  <link rel="icon" href="/favicon.svg" />
+  <!-- Apply the saved (or system) theme before first paint to avoid a flash -->
+  <script>document.documentElement.classList.toggle("dark",localStorage.theme?localStorage.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches)</script>
+</head>
+<body class="bg-white text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-200">
+  <div id="app"></div>
+  <noscript>This shop needs JavaScript to run.</noscript>
+  <script type="module" src="/src/pages/shop.js"></script>
+</body>
+</html>
